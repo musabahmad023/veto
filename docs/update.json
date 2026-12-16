@@ -3,17 +3,17 @@
   "latestVersionName": "1.2",
   "minVersionCode": 1,
   "apkUrl": "https://github.com/musabahmad023/veto/releases/download/v1.2/Veto.apk",
-  "sha256": "0d0043b015d08bf8fdbe39e2e235b98dfef99a112793250438508e26b4dc8b05",
+  "sha256": "61f710d4e9dcce7cec54c1412e1c40be8dd9e0c343cce9689e8f72e137a243c6",
   "notes": {
     "en": [
       "Faster, more reliable auto-start after phone reboot",
-      "Notification alert if Veto cannot start on boot",
-      "Direct shortcut to Veto's battery settings"
+      "Direct shortcut to Veto's battery settings",
+      "Invite friends in Settings & Share button on Home"
     ],
     "ur": [
       "فون ری اسٹارٹ ہونے کے بعد تیز تر اور بہتر آٹو اسٹارٹ",
-      "اگر بوٹ پر Veto شروع نہ ہو سکے تو واضح نوٹیفکیشن",
-      "Veto کی بیٹری سیٹنگز کے لیے براہ راست شارٹ کٹ"
+      "Veto کی بیٹری سیٹنگز کے لیے براہ راست شارٹ کٹ",
+      "سیٹنگز میں دوستوں کو مدعو کریں اور ہوم پر شیئر بٹن"
     ]
   }
 }
