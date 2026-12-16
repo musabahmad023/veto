@@ -1,0 +1,19 @@
+{
+  "latestVersionCode": 2,
+  "latestVersionName": "1.1",
+  "minVersionCode": 1,
+  "apkUrl": "https://github.com/musabahmad023/veto/releases/download/v1.1/Veto.apk",
+  "sha256": "24b8ebe1a370fdb0bd9ab63390194118b8fa671c33957e3cc9928b4c04685859",
+  "notes": {
+    "en": [
+      "Pause & Stop PIN prompt now opens cleanly over your current app",
+      "In-app update system with verified downloads",
+      "UI polish and layout improvements"
+    ],
+    "ur": [
+      "نوٹیفکیشن سے PIN پرامپٹ اب موجودہ ایپ کے اوپر کھلتا ہے",
+      "تصدیق شدہ ان ایپ اپ ڈیٹ سسٹم",
+      "UI میں بہتری اور ترتیب کی اصلاحات"
+    ]
+  }
+}
