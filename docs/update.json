@@ -1,19 +1,19 @@
 {
-  "latestVersionCode": 2,
-  "latestVersionName": "1.1",
+  "latestVersionCode": 3,
+  "latestVersionName": "1.2",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/musabahmad023/veto/releases/download/v1.1/Veto.apk",
-  "sha256": "24b8ebe1a370fdb0bd9ab63390194118b8fa671c33957e3cc9928b4c04685859",
+  "apkUrl": "https://github.com/musabahmad023/veto/releases/download/v1.2/Veto.apk",
+  "sha256": "0d0043b015d08bf8fdbe39e2e235b98dfef99a112793250438508e26b4dc8b05",
   "notes": {
     "en": [
-      "Pause & Stop PIN prompt now opens cleanly over your current app",
-      "In-app update system with verified downloads",
-      "UI polish and layout improvements"
+      "Faster, more reliable auto-start after phone reboot",
+      "Notification alert if Veto cannot start on boot",
+      "Direct shortcut to Veto's battery settings"
     ],
     "ur": [
-      "نوٹیفکیشن سے PIN پرامپٹ اب موجودہ ایپ کے اوپر کھلتا ہے",
-      "تصدیق شدہ ان ایپ اپ ڈیٹ سسٹم",
-      "UI میں بہتری اور ترتیب کی اصلاحات"
+      "فون ری اسٹارٹ ہونے کے بعد تیز تر اور بہتر آٹو اسٹارٹ",
+      "اگر بوٹ پر Veto شروع نہ ہو سکے تو واضح نوٹیفکیشن",
+      "Veto کی بیٹری سیٹنگز کے لیے براہ راست شارٹ کٹ"
     ]
   }
 }
